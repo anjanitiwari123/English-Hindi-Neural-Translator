@@ -2,8 +2,8 @@ streamlit
 torch
 transformers==4.38.2
 sentencepiece
-accelerate
-peft
+accelerate==0.29.3
+peft==0.10.0
 huggingface_hub
 sacremoses
 IndicTransToolkit
