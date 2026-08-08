@@ -1,0 +1,43 @@
+{
+  "num_samples": 500,
+  "base_model": {
+    "bleu": 18.45,
+    "chrf": 38.16
+  },
+  "lora_model": {
+    "bleu": 23.24,
+    "chrf": 44.71
+  },
+  "sample_translations": [
+    {
+      "english": "DVD + RW dual layer",
+      "reference": "DVD + RW दोहरा स्तर",
+      "base_prediction": "डीवीडी + आरडब्ल्यू दोहरी परत",
+      "lora_prediction": "डीवीडी + आरडब्ल्यू दोहरी परत"
+    },
+    {
+      "english": "Do you really want to add \"% s\" to the selection and use the third version of the ISO9660 standard to support it?",
+      "reference": "क्या आप वाकई \"% s\" को चयन में जोड़ना चाहते हैं और ISO9660 मानक के तीसरे संस्करण को इसे समर्थन देने के लिए प्रयोग करना चाहते हैं?",
+      "base_prediction": "क्या आप वास्तव में चयन में \"% s\" जोड़ना चाहते हैं और इसका समर्थन करने के लिए ISO9660 मानक के तीसरे संस्करण का उपयोग करना चाहते हैं?",
+      "lora_prediction": "क्या आप वास्तव में \"% s\" को चयन में जोड़ना चाहते हैं और इसे समर्थन देने के लिए ISO9660 मानक के तीसरे संस्करण का उपयोग करना चाहते हैं?"
+    },
+    {
+      "english": "Scale Factor",
+      "reference": "कारक",
+      "base_prediction": "स्केल फैक्टर",
+      "lora_prediction": "स्केल कारक"
+    },
+    {
+      "english": "user offline",
+      "reference": "उपयोक्ता ऑफ़लाइन",
+      "base_prediction": "ऑफ़लाइन उपयोगकर्ता",
+      "lora_prediction": "उपयोगकर्ता ऑफ़लाइन"
+    },
+    {
+      "english": "Auto - Indent",
+      "reference": "स्वचालित हाशिया",
+      "base_prediction": "स्वतः-इंडेंट",
+      "lora_prediction": "स्वतः-इंडेंट"
+    }
+  ]
+}

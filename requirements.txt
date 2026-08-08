@@ -1,0 +1,11 @@
+torch
+transformers
+peft
+accelerate
+sentencepiece
+sacrebleu
+sacremoses
+pandas
+scikit-learn
+streamlit
+IndicTransToolkit
